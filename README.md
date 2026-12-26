@@ -6,6 +6,7 @@ Freelance in the Toptal network.
 
 ## Projects
 
+- [tymaat](https://github.com/x71c9/tymaat): programming language for the AI era; a person writes in short plain text sections what the software should do, an AI agent writes the code and the tests of the sections that changed, and the decisions left to the agent are recorded in the build report. Experimental.
 - [damasco](https://github.com/x71c9/damasco): self-hosted website builder that works with an existing Claude or ChatGPT subscription; Claude Code or Codex build and change the site through a chat, and a CMS keeps it editable without the AI. [damasco.dev](https://damasco.dev)
 - [tempesta](https://github.com/x71c9/tempesta): bookmark manager CLI inspired by pass, with Git sync and a [browser extension](https://github.com/x71c9/tempesta-browser-extension) for Firefox and Chromium.
 - [dogma](https://github.com/x71c9/dogma): pulls secrets from vault backends and infrastructure outputs into sops-encrypted files and deploys them to machines.
