@@ -1,8 +1,14 @@
-Software engineer: Rust command-line tools for Linux, NixOS infrastructure on Hetzner Cloud, TypeScript libraries.
+Software engineer
 
-Solutions Architect at Assist Digital.
+Rust command-line tools for Linux, NixOS infrastructure, TypeScript libraries.
 
-Freelance in the Toptal network.
+---
+
+Solutions Architect and Cloud engineer at Assist Digital.
+
+Core backend and AI engineer in the Toptal network.
+
+---
 
 ## Projects
 
